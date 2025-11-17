@@ -1,0 +1,86 @@
+body {
+  text-align: center;
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background: #efb0c9;
+  background: linear-gradient(#efb0c9, #a2d2ff);
+  color: #ffffff;
+}
+h1,
+h2,
+h4 {
+  text-shadow: 0px 0px 2px #000;
+}
+.img {
+  width: 200px;
+  border: 5px solid #a2d2ff;
+  border-radius: 50%;
+}
+#bday-age {
+  background: #a2d2ff;
+  padding: 5px 10px;
+  margin: 15px 0 10px 0;
+  border-radius: 8px;
+}
+
+#bday-date {
+  background: #a2d2ff;
+  padding: 5px 10px;
+  margin-top: 0;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.gift-section {
+  margin-top: 50px;
+}
+.gift-title {
+  margin-bottom: 10px;
+}
+.gift-hint {
+  margin-top: 0;
+}
+.gift-img {
+  margin: 0 auto;
+  width: 500px;
+  height: 500px;
+  border: 6px solid white;
+  border-radius: 20px;
+  background: url("gift-img.png");
+  background-size: cover;
+}
+
+#gift-happy:hover {
+  background-image: url("excited.gif");
+}
+
+#gift-emotional:hover {
+  background-image: url("emotional.gif");
+}
+
+#gift-genius:hover {
+  background-image: url("genius.gif");
+}
+
+#gift-angry:hover {
+  background-image: url("angry.gif");
+}
+#gift-hug:hover {
+  background-image: url("hug.gif");
+}
+
+#footer-section {
+  font-style: italic;
+  width: 500px;
+  margin: 40px auto 40px;
+  font-size: 25px;
+}
+
+a {
+  color: #fff;
+}
